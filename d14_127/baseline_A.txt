@@ -1,5 +1,5 @@
-frame     box  lớp
-s01f58     40  {'Car': 21, 'Cyclist': 16, 'Pedestrian': 3}  cảnh báo kích thước=2  6.1s  | xóa 24 thêm 5 sửa 11 → chi phí 17.7
-s02f30     20  {'Car': 18, 'Cyclist': 2}  cảnh báo kích thước=1  5.8s  | xóa 10 thêm 0 sửa 8 → chi phí 7.0
-s03f33     34  {'Car': 20, 'Cyclist': 10, 'Pedestrian': 4}  cảnh báo kích thước=0  5.2s  | xóa 31 thêm 2 sửa 1 → chi phí 11.8
-TỔNG (3 frame có nhãn): GT 36, dự đoán 94, khớp 29, xóa 65, thêm 7, sửa 20 → chi phí 36.5
+frame     box  lớp
+s01f58     40  {'Car': 21, 'Cyclist': 16, 'Pedestrian': 3}  cảnh báo kích thước=2  6.1s  | xóa 24 thêm 5 sửa 11 → chi phí 17.7
+s02f30     20  {'Car': 18, 'Cyclist': 2}  cảnh báo kích thước=1  5.8s  | xóa 10 thêm 0 sửa 8 → chi phí 7.0
+s03f33     34  {'Car': 20, 'Cyclist': 10, 'Pedestrian': 4}  cảnh báo kích thước=0  5.2s  | xóa 31 thêm 2 sửa 1 → chi phí 11.8
+TỔNG (3 frame có nhãn): GT 36, dự đoán 94, khớp 29, xóa 65, thêm 7, sửa 20 → chi phí 36.5
