@@ -1,0 +1,15 @@
+Task D14-127-B, task_id=15, job_id=15
+Source: saved CVAT annotations; 187 cuboid Shapes; 0 Tracks
+Frame names verified against assigned B list and original upload bundle; prediction fingerprint matches task 15
+s01f02: 29 cuboids
+s01f30: 9 cuboids
+s01f47: 17 cuboids
+s02f03: 11 cuboids
+s02f21: 14 cuboids
+s02f45: 7 cuboids
+s04f00: 19 cuboids
+s04f25: 23 cuboids
+s04f53: 10 cuboids
+s05f04: 14 cuboids
+s05f26: 26 cuboids
+s05f46: 8 cuboids
